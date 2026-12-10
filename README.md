@@ -26,8 +26,8 @@ Python 3, standard library only.
 ## Installation
 
 ```bash
-git clone https://github.com/e-cerenankara/traveling-salesman-problem.git
-cd traveling-salesman-problem
+git clone https://github.com/e-cerenankara/travelling-salesman-problem.git
+cd travelling-salesman-problem
 ```
 
 ## Usage
